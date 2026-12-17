@@ -1,0 +1,4 @@
+image,stock_percent,empty_slots,total_slots,products,status
+shelf_full,100.0,0,18,18,FULLY STOCKED
+shelf_low,22.2,14,18,4,LOW STOCK - RESTOCK NEEDED
+shelf_medium,72.2,5,18,13,PARTIALLY STOCKED
